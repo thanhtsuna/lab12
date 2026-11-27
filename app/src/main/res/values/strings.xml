@@ -1,0 +1,25 @@
+
+<resources>
+    <string name="app_name">Quản lý nước ép</string>
+    <string name="delete">Xóa</string>
+    <string name="juice_name">Tên nước ép</string>
+    <string name="juice_description">Mô tả</string>
+    <string name="save">Lưu</string>
+    <string name="rating">Đánh giá</string>
+    <string name="color">Màu sắc</string>
+    <string name="add_juice">Thêm nước ép</string>
+    <string name="bottom_sheet_headline">Thông tin nước ép</string>
+    <string name="juice_color">Nước ép màu %s</string>
+    <plurals name="number_of_stars">
+        <item quantity="one">%d sao</item>
+        <item quantity="other">%d sao</item>
+    </plurals>
+
+    <string name="red">Đỏ</string>
+    <string name="blue">Xanh dương</string>
+    <string name="green">Xanh lá</string>
+    <string name="cyan">Xanh lơ</string>
+    <string name="yellow">Vàng</string>
+    <string name="magenta">Hồng tím</string>
+    <string name="orange">Cam</string>
+</resources>
